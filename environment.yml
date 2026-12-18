@@ -1,0 +1,6 @@
+name: retort-p10
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - pip: [-r requirements.txt]
